@@ -1,0 +1,9 @@
+# Example LAMMPS input script with common setup mistakes
+units           real
+boundary        p p f
+pair_style      lj/cut/coul/long 10.0
+kspace_style    pppm 1.0e-4
+timestep        3.0
+fix             1 all nve
+fix             2 all nvt temp 300.0 300.0 15.0
+run             1000

@@ -1,0 +1,18 @@
+# Example GROMACS energy.xvg output
+@    title "Sample Energy Series"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "(kJ/mol)"
+@ s0 legend "Potential"
+@ s1 legend "Temperature"
+0.0   -45200.0  295.1
+2.0   -45310.0  298.4
+4.0   -45390.0  299.8
+6.0   -45405.0  300.2
+8.0   -45412.0  300.5
+10.0  -45408.0  299.9
+12.0  -45415.0  300.1
+14.0  -45411.0  300.3
+16.0  -45409.0  299.7
+18.0  -45413.0  300.0
+20.0  -45410.0  300.2
+22.0  -45414.0  299.8

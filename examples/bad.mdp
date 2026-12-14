@@ -1,0 +1,11 @@
+; Example GROMACS .mdp file with common setup mistakes
+integrator               = md
+dt                       = 0.002
+nsteps                   = 50000
+cutoff-scheme            = group
+coulombtype              = Cut-off
+rcoulomb                 = 1.0
+rvdw                     = 1.2
+tcoupl                   = berendsen
+pcoupl                   = Parrinello-Rahman
+gen_vel                  = yes
